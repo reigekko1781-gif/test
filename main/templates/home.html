@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Home</title>
+  </head>
+  <body>
+   {% for home in homes %}
+    <p>{{ home.text }}</p>
+  {% empty %}
+    <p>nothing to view</p>
+  {% endfor %}
+
+  <style>
+
+    p {
+        padding-left: 10%;
+        padding-right: 10%;
+        font-family: Arial, Helvetica, sans-serif;
+        color: black;
+    }
+
+  </style>
+  </body>
+</html>
